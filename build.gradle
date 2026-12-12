@@ -115,7 +115,7 @@ dependencies {
     testImplementation "org.springframework.boot:spring-boot-starter-test"
     testImplementation "org.springframework.restdocs:spring-restdocs-mockmvc:3.0.3"
     testImplementation "org.springframework.security:spring-security-test"
-    testImplementation "org.junit.jupiter:junit-jupiter:5.13.0"
+    testImplementation "org.junit.jupiter:junit-jupiter:5.14.5"
 }
 
 // Modify JavaCompile tasks configuration
