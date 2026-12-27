@@ -28,7 +28,7 @@ plugins {
     id "net.researchgate.release" version "3.1.0"
     id "com.gorylenko.gradle-git-properties" version "2.5.0"
     id "jacoco"
-    id "com.github.ben-manes.versions" version "0.52.0"
+    id "com.github.ben-manes.versions" version "0.67.0"
 }
 
 description = 'IDORIS - An Integrated Data Type and Operations Registry with Inheritance System'
